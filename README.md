@@ -1,24 +1,22 @@
-# Hello There
+# NutriConta
 
-oi
+Web app responsivo para registrar refeições com apoio de fotos e estimar calorias por porção.
 
-This project was built with [Lovable](https://lovable.dev).
+## Publicação
 
-## Build with Lovable
+O site é publicado pelo GitHub Actions / GitHub Pages a partir de `main`.
+URL esperada: https://thiigluz.github.io/hello-there/
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/fb53a446-5528-4de6-8fd7-389cb0397128).
+## Como funciona
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- Envie uma foto da refeição usando a câmera ou a galeria do celular.
+- Confirme o alimento na lista e informe a porção em gramas.
+- O app calcula uma estimativa de calorias e atualiza o diário da sessão.
 
-## Development
+## Limitações importantes
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+A foto é exibida localmente e não é enviada para um servidor. Esta versão não identifica alimentos automaticamente por IA; a pessoa precisa selecionar o alimento. Os valores são médias aproximadas por 100 g e não substituem avaliação nutricional.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## Desenvolvimento
+
+A versão web está no arquivo estático `index.html`. O projeto iOS permanece em `ios/`.
